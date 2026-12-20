@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: gempy
-  version: "2026.0.3"
+  version: "2026.2.0"
 
 package:
   name: gempy
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/gempy-${{ version }}.tar.gz
-  sha256: 35f7b181a92767a925b3714dbee03cf6fa3b7315c3cddc4753c0f440dd1173c5
+  sha256: d231f101e55679cce38dd52c0f6215ca21f883338a0afffdf5efdf155b6e48ab
 
 build:
   number: 0
